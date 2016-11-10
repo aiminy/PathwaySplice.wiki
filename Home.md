@@ -1,3 +1,3 @@
 Welcome to the PathwaySplice wiki!
 
-This wiki let user know how to set up and run PathwaySplice
+PathwaySplice is an R Package to perform alternative splicing analysis based on exon and splicing junction analysis results
